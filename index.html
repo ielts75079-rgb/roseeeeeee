@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Rose Day 🌹</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(to bottom, #ffccd5, #ffe6e6);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      flex-direction: column;
+      text-align: center;
+    }
+
+    h1 {
+      color: #e60039;
+      font-size: 3em;
+      margin-bottom: 20px;
+    }
+
+    .rose {
+      width: 150px;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+
+    .rose:hover {
+      transform: scale(1.1);
+    }
+
+    #message {
+      font-size: 1.5em;
+      color: #990033;
+      margin-top: 20px;
+      min-height: 40px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Happy Rose Day to my Rose! 🌹</h1>
+  <img class="rose" id="rose" src="https://i.ibb.co/Y7f5n8r/rose.png" alt="Rose">
+  <p id="message">Touch me 🌹</p>
+
+  <script>
+    const rose = document.getElementById('rose');
+    const message = document.getElementById('message');
+
+    const sweetMessages = [
+      "You make my heart bloom ❤️",
+      "My life is sweeter with you 🌸",
+      "Every moment with you is magic ✨",
+      "You're my forever rose 🌹"
+    ];
+
+    rose.addEventListener('click', () => {
+      const random = Math.floor(Math.random() * sweetMessages.length);
+      message.textContent = sweetMessages[random];
+    });
+  </script>
+</body>
+</html>
